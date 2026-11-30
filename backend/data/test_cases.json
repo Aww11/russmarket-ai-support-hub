@@ -1,0 +1,72 @@
+[
+  {
+    "operation_id": "C-17",
+    "operation_type": "onboarding",
+    "crm": {
+      "status": "documents_pending",
+      "recorded_at": "2026-11-18T08:00:00+03:00",
+      "first_working_day": "2026-11-19",
+      "documents_status": "pending"
+    },
+    "messages": [
+      {
+        "author": "Сотрудник",
+        "text": "Вчера отправил фотографии документов руководителю в личку",
+        "timestamp": "2026-11-18T08:15:00+03:00"
+      }
+    ]
+  },
+  {
+    "operation_id": "C-24",
+    "operation_type": "offboarding",
+    "crm": {
+      "status": "awaiting_manager_confirmation",
+      "recorded_at": "2026-11-18T08:05:00+03:00",
+      "last_working_day": "2026-11-18",
+      "manager_confirmation_received": false
+    },
+    "messages": [
+      {
+        "author": "Сотрудник",
+        "text": "С руководителем всё обсудили, он в курсе",
+        "timestamp": "2026-11-18T08:20:00+03:00"
+      }
+    ]
+  },
+  {
+    "operation_id": "П-08",
+    "operation_type": "card_delivery",
+    "crm": {
+      "status": "in_transit",
+      "recorded_at": "2026-11-18T08:30:00+03:00",
+      "delivery_status": "in_transit",
+      "due_at": "2026-11-18T10:00:00+03:00",
+      "expected_delivery_at": "2026-11-18T10:00:00+03:00"
+    },
+    "messages": [
+      {
+        "author": "Курьер",
+        "text": "Задерживаюсь, раньше 13:00 не приеду",
+        "timestamp": "2026-11-18T09:00:00+03:00"
+      }
+    ]
+  },
+  {
+    "operation_id": "П-09",
+    "operation_type": "card_delivery",
+    "crm": {
+      "status": "Принято",
+      "recorded_at": "2026-11-18T09:20:00+03:00",
+      "delivery_status": "accepted",
+      "accepted_at": "2026-11-18T09:20:00+03:00",
+      "quantity_checked": true
+    },
+    "messages": [
+      {
+        "author": "Получатель",
+        "text": "Карты получили, количество проверили",
+        "timestamp": "2026-11-18T09:22:00+03:00"
+      }
+    ]
+  }
+]
